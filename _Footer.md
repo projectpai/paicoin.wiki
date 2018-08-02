@@ -1,0 +1,2 @@
+**by Project PAI**
+[Project Site](https://projectpai.com) | [Twitter @ProjectPAI](https://twitter.com/ProjectPAI) | [Forum](https://www.paiforum.com/) | [Telegram ENG](https://t.me/projectpai) | [Telegram CN](https://t.me/projectpaiCN) | [Telegram JP](https://t.me/ProjectPAIJapanOFFICIAL) | [Telegram KO](https://t.me/ProjectPAIKoreaOFFICIAL)
