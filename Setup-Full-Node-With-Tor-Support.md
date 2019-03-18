@@ -62,7 +62,7 @@ _If building with RPC wallet and QT remove_ `--disable-wallet`
 `CookieAuthentication 1`
 `CookieAuthFileGroupReadable 1`
 
-**Restart Tor to insure changes take effect:**
+**Restart Tor to ensure changes take effect:**
 
 `sudo service tor restart`
 
@@ -74,13 +74,13 @@ _If building with RPC wallet and QT remove_ `--disable-wallet`
 
 `id <username>`
 
-Close SSH session and connect again or if local machine, close terminal session and reopne new one.
+Close SSH session and connect again or if local machine, close terminal session and reopen new one.
 
 **Test paicoind is working with Tor support:**
 
 `paicoind -daemon -listenonion -debug=tor`
 
-**Check debug log to insure working:**
+**Check debug log to ensure working:**
 
 `tail -f ~/.paicoin/debug.log | grep tor`
 
